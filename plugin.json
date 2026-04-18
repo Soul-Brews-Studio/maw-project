@@ -1,0 +1,22 @@
+{
+  "name": "project",
+  "version": "0.1.0",
+  "entry": "./src/index.ts",
+  "sdk": "^1.0.0",
+  "description": "Orchestrate learn + incubate workflows across external repos. Migrated from Oracle /project skill.",
+  "cli": {
+    "command": "project",
+    "help": "maw project <learn|incubate|find|list> [args...]",
+    "subcommands": {
+      "learn": "Clone repo for study (read-only reference) — delegates to @maw/learn",
+      "incubate": "Clone repo for active development — delegates to @maw/incubate",
+      "find": "Search ghq clones + vault symlinks by query",
+      "list": "List all tracked learn + incubate projects"
+    },
+    "flags": {
+      "--dry-run": "boolean",
+      "--json": "boolean"
+    }
+  },
+  "api": { "path": "/project", "methods": ["POST"] }
+}

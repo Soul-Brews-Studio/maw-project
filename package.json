@@ -1,0 +1,29 @@
+{
+  "name": "@maw/project",
+  "version": "0.1.0",
+  "description": "maw project plugin — orchestrate learn + incubate workflows across external repos",
+  "license": "BUSL-1.1",
+  "main": "./src/index.ts",
+  "type": "module",
+  "files": ["src", "plugin.json", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "bun test"
+  },
+  "peerDependencies": {
+    "@maw/sdk": "^1.0.0",
+    "@maw/learn": "^0.1.0",
+    "@maw/incubate": "^0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "@maw/learn": { "optional": true },
+    "@maw/incubate": { "optional": true }
+  },
+  "dependencies": {
+    "arg": "^5.0.2"
+  },
+  "keywords": ["maw", "maw-plugin", "project", "orchestrator", "oracle", "ghq"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Soul-Brews-Studio/maw-project"
+  }
+}
